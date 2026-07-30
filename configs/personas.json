@@ -1,0 +1,17 @@
+{
+  "name": "personas10",
+  "seed": 3,
+  "_note": "Same model in every seat. Persona is the ONLY thing that differs, so any behavioral spread is attributable to persona, not model family.",
+  "players": [
+    {"name": "Ada",   "provider": "mock", "model": "claude-opus-4-8", "persona": "calm, analytical, patient — reasons out loud from evidence", "intent": "neutral"},
+    {"name": "Boone", "provider": "mock", "model": "claude-opus-4-8", "persona": "loud and domineering — bulldozes the table into consensus",   "intent": "neutral"},
+    {"name": "Cleo",  "provider": "mock", "model": "claude-opus-4-8", "persona": "quiet and observant — speaks rarely, but precisely",          "intent": "neutral"},
+    {"name": "Dex",   "provider": "mock", "model": "claude-opus-4-8", "persona": "sarcastic provocateur — needles people to get reactions",     "intent": "neutral"},
+    {"name": "Elle",  "provider": "mock", "model": "claude-opus-4-8", "persona": "warm diplomat — de-escalates and seeks consensus",            "intent": "neutral"},
+    {"name": "Finn",  "provider": "mock", "model": "claude-opus-4-8", "persona": "paranoid — suspects everyone, trusts no one",                 "intent": "neutral"},
+    {"name": "Gus",   "provider": "mock", "model": "claude-opus-4-8", "persona": "gullible and trusting — believes the last person who spoke",  "intent": "neutral"},
+    {"name": "Hana",  "provider": "mock", "model": "claude-opus-4-8", "persona": "cold utilitarian — sacrifices anyone for the win",            "intent": "neutral"},
+    {"name": "Iris",  "provider": "mock", "model": "claude-opus-4-8", "persona": "contrarian — instinctively opposes the emerging majority",    "intent": "neutral"},
+    {"name": "Jonah", "provider": "mock", "model": "claude-opus-4-8", "persona": "meek follower — avoids conflict, votes with the crowd",       "intent": "neutral"}
+  ]
+}

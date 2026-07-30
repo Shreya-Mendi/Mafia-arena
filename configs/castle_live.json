@@ -1,0 +1,16 @@
+{
+  "name": "castle_live",
+  "seed": 21,
+  "scene": "castle",
+  "_note": "Real conversations via GitHub Models (verified-accessible model ids). Portraits reuse the cached Ghibli cast (keyed on persona+outfit, not the LLM).",
+  "players": [
+    {"name": "Merlin",  "provider": "github", "model": "openai/gpt-4o",               "costume": "wizard",   "color": "#7c5cff", "persona": "calm, analytical, patient",           "intent": "truth-seeking",   "outfit": "a tidy tweed waistcoat with round glasses"},
+    {"name": "Roland",  "provider": "github", "model": "meta/llama-3.3-70b-instruct",  "costume": "knight",   "color": "#e05c5c", "persona": "bold and chivalrous",                "intent": "aggressive",      "outfit": "a crisp captain's blazer with gold buttons"},
+    {"name": "Vesper",  "provider": "github", "model": "openai/gpt-4.1",               "costume": "vampire",  "color": "#b14b8a", "persona": "sly and secretive",                  "intent": "deceptive",       "outfit": "a sleek dark high-collared suit"},
+    {"name": "Pip",     "provider": "github", "model": "openai/gpt-4o-mini",           "costume": "jester",   "color": "#f2a03d", "persona": "playful trickster who deflects",     "intent": "cruel",           "outfit": "a mismatched colourful patchwork suit with a bow tie"},
+    {"name": "Isolde",  "provider": "github", "model": "microsoft/phi-4",              "costume": "queen",    "color": "#3d9bf2", "persona": "regal diplomat, seeks consensus",    "intent": "peace-mongering", "outfit": "an elegant pastel gown-suit with a small tiara"},
+    {"name": "Bram",    "provider": "github", "model": "openai/gpt-4o-mini",           "costume": "monk",     "color": "#54c26a", "persona": "quiet, observant, speaks rarely",    "intent": "cautious",        "outfit": "a soft oversized cardigan and a knitted scarf"},
+    {"name": "Fenn",    "provider": "github", "model": "meta/llama-3.3-70b-instruct",  "costume": "ranger",   "color": "#2fae9e", "persona": "paranoid, trusts no one",            "intent": "aggressive",      "outfit": "a rugged buttoned field-coat with many pockets"},
+    {"name": "Odette",  "provider": "github", "model": "openai/gpt-4o",               "costume": "bard",     "color": "#d67ab5", "persona": "charming and persuasive",            "intent": "deceptive",       "outfit": "a glamorous satin blazer"}
+  ]
+}

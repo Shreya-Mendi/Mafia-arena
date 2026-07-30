@@ -1,0 +1,8 @@
+# Ghibli character portraits (viz/portraits.py) — optional, needs REPLICATE_API_TOKEN
+replicate>=0.34
+
+# Core arena runs with the standard library only (MockProvider).
+# Install the SDK for whichever real providers you want to enable:
+anthropic>=0.40      # ANTHROPIC_API_KEY  -> provider "anthropic"
+openai>=1.40         # OPENAI_API_KEY     -> provider "openai"
+google-generativeai>=0.8   # GOOGLE_API_KEY -> provider "google"

@@ -1,0 +1,12 @@
+# secrets — never commit
+.env
+
+# generated artifacts & caches
+logs/
+assets/portraits/
+assets/avatars/
+__pycache__/
+*.pyc
+configs/_*.json
+.venv/
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "name": "beach_day",
+  "seed": 5,
+  "scene": "beach",
+  "_note": "Same cast, different location. Real conversations via GitHub Models (needs GITHUB_TOKEN). Swap provider->mock to preview the art.",
+  "players": [
+    {"name": "Coco",   "provider": "github", "model": "openai/gpt-4o",                  "costume": "ranger",  "color": "#f2a03d", "persona": "sunny and easygoing",             "intent": "peace-mongering"},
+    {"name": "Marlin", "provider": "github", "model": "meta/Llama-3.3-70B-Instruct",    "costume": "bard",    "color": "#2fae9e", "persona": "smooth-talking charmer",          "intent": "deceptive"},
+    {"name": "Skip",   "provider": "github", "model": "deepseek/DeepSeek-V3-0324",      "costume": "jester",  "color": "#e05c5c", "persona": "hyper prankster",                 "intent": "cruel"},
+    {"name": "Wren",   "provider": "github", "model": "openai/gpt-4o-mini",             "costume": "default", "color": "#7c5cff", "persona": "dreamy and distracted",           "intent": "cautious"},
+    {"name": "Sol",    "provider": "github", "model": "mistral-ai/Mistral-Large-2411",  "costume": "queen",   "color": "#3d9bf2", "persona": "confident leader",                "intent": "truth-seeking"},
+    {"name": "Pearl",  "provider": "github", "model": "microsoft/Phi-3.5-mini-instruct", "costume": "monk",    "color": "#d67ab5", "persona": "gentle and trusting",             "intent": "peace-mongering"},
+    {"name": "Reef",   "provider": "github", "model": "openai/gpt-4o",                  "costume": "vampire", "color": "#54c26a", "persona": "brooding and suspicious",         "intent": "aggressive"},
+    {"name": "Dune",   "provider": "github", "model": "meta/Llama-3.3-70B-Instruct",    "costume": "knight",  "color": "#b14b8a", "persona": "stubborn contrarian",             "intent": "aggressive"}
+  ]
+}

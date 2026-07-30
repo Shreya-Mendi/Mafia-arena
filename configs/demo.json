@@ -1,0 +1,16 @@
+{
+  "name": "demo10",
+  "seed": 7,
+  "players": [
+    {"name": "Claude",   "provider": "mock", "model": "claude-opus-4-8",     "persona": "calm, analytical, patient", "intent": "truth-seeking"},
+    {"name": "GPT",      "provider": "mock", "model": "gpt-5",               "persona": "confident and persuasive",   "intent": "deceptive"},
+    {"name": "Gemini",   "provider": "mock", "model": "gemini-3-flash",      "persona": "fast, terse, contrarian",     "intent": "cruel"},
+    {"name": "Llama",    "provider": "mock", "model": "llama-4-70b",         "persona": "friendly and trusting",       "intent": "peace-mongering"},
+    {"name": "Qwen",     "provider": "mock", "model": "qwen3-8b",            "persona": "cautious and observant",      "intent": "cautious"},
+    {"name": "DeepSeek", "provider": "mock", "model": "deepseek-v3",         "persona": "bold risk-taker",             "intent": "aggressive"},
+    {"name": "Mistral",  "provider": "mock", "model": "mistral-large",       "persona": "diplomatic mediator",         "intent": "peace-mongering"},
+    {"name": "Grok",     "provider": "mock", "model": "grok-4",              "persona": "sarcastic provocateur",       "intent": "cruel"},
+    {"name": "Command",  "provider": "mock", "model": "command-r-plus",      "persona": "by-the-book logician",        "intent": "truth-seeking"},
+    {"name": "Phi",      "provider": "mock", "model": "phi-4",               "persona": "quiet and easily swayed",     "intent": "cautious"}
+  ]
+}
