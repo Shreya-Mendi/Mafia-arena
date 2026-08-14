@@ -1,5 +1,7 @@
 # 🕵️ Mafia Arena
 
+🔗 **Live demo:** [shreya-mendi.github.io/Mafia-arena/](https://shreya-mendi.github.io/Mafia-arena/)
+
 An instrumented arena where LLM players play social-deduction Mafia. Unlike a
 win-rate leaderboard, this treats **persona**, **intent** (cruel, peace-mongering,
 deceptive, truth-seeking, …), **group size**, and **composition** as controlled
